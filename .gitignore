@@ -4,7 +4,7 @@ venv/
 env/
 
 # Environment variables (never commit secrets)
-.env.example
+.env
 
 # Python cache & artifacts
 __pycache__/
