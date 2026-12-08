@@ -127,3 +127,7 @@ pytest
 - **Model `qwen3.5:4b` is missing**: Run `ollama pull qwen3.5:4b` in PowerShell.
 - **GitHub API rate limit reached (60 requests/hour unauthenticated)**: Add an optional personal access token (`GITHUB_TOKEN=...`) to your `.env` file to raise the limit to 5,000 requests/hour.
 - **Slow AI response on CPU**: On a 16 GB RAM laptop without a dedicated GPU, `qwen3.5:4b` inference typically takes 20–90 seconds. If it times out, increase `OLLAMA_TIMEOUT_SECONDS` in `.env` (for example, `180`).
+
+
+
+SO WHAT ARE YOU WAITING FOR ?? JUST TEST IT ON YOUR PC.
